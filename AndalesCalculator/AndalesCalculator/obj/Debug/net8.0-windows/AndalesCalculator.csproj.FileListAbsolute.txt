@@ -1,0 +1,16 @@
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\bin\Debug\net8.0-windows\AndalesCalculator.exe
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\bin\Debug\net8.0-windows\AndalesCalculator.deps.json
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\bin\Debug\net8.0-windows\AndalesCalculator.runtimeconfig.json
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\bin\Debug\net8.0-windows\AndalesCalculator.dll
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\bin\Debug\net8.0-windows\AndalesCalculator.pdb
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.Form1.resources
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.csproj.GenerateResource.cache
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.AssemblyInfoInputs.cache
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.AssemblyInfo.cs
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.csproj.CoreCompileInputs.cache
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.dll
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\refint\AndalesCalculator.dll
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.pdb
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\AndalesCalculator.genruntimeconfig.cache
+D:\c#\calculator\AndalesCalculator\AndalesCalculator\obj\Debug\net8.0-windows\ref\AndalesCalculator.dll
